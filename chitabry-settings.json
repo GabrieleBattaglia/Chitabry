@@ -3446,7 +3446,7 @@
             "data": "2026-05-15 13:32:18"
         }
     ],
-    "ultimo_controllo_pulizia_midi": "2026-10-27",
+    "ultimo_controllo_pulizia_midi": "2026-12-03",
     "tipo_suono": "banco",
     "midi_strumento": 12,
     "midi_in_dispositivo": "",
@@ -3457,5 +3457,5 @@
         "dur": 4.0,
         "fluidsynth": "E:\\git\\Mine\\MeTeOra\\fluidsynth"
     },
-    "soglia_accordatore": 60
+    "soglia_accordatore": 65
 }
