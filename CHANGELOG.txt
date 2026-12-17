@@ -2,6 +2,11 @@ Chitabry, cronologia delle versioni.
 Autori: Gabriele Battaglia (IZ4APU) & ClaudIA (Claude Opus 5.5, modalita' auto).
 Le voci dicono cosa cambia all'uso, non come e' fatto il codice. Sotto ogni versione, i punti con l'asterisco.
 
+Versione 10.1.0 (17 dicembre 2026)
+Il menu principale in ordine d'uso, scelto da Gabriele il 17 dicembre 2026 (issue 63).
+*   Le voci del menu principale scelte piu' spesso vengono per prime, nell'elenco del punto interrogativo e nelle lettere suggerite dal prompt; a parita' l'ordine e' alfabetico. L'ordine segue le abitudini recenti, perche' a ogni scelta i conti delle altre voci calano un poco, e resta nel file delle impostazioni. Gli altri menu non cambiano. Serve GBUtils con menu alla 5.4.0.
+*   La guida passa alla revisione 29: dice dell'ordine d'uso e corregge la frase sulla parola scritta per intero, che il menu, da tempo, riconosce anche quando si ricopiano le lettere gia' completate.
+
 Versione 10.0.3 (28 ottobre 2026)
 Tre ritocchi chiesti da Gabriele il 28 ottobre 2026.
 *   La voce Manico dello strumento del menu principale si chiama Disposizione note, perche' non tutti gli strumenti hanno un manico: con l'armonica mostra i fori. La funzione e' la stessa (issue 61).

@@ -1,5 +1,5 @@
 Benvenuti nel manuale, istruzioni per l'uso, di Chitabry.
-L'ultima revisione di questo documento e' la numero 28, di mercoledi' 28 ottobre 2026, per la versione 10.0.3.
+L'ultima revisione di questo documento e' la numero 29, di giovedi' 17 dicembre 2026, per la versione 10.1.0.
 A cura di Gabriele Battaglia (IZ4APU) & ClaudIA (Claude Opus 5.5, modalita' auto).
 
 Indice Dettagliato degli Argomenti:
@@ -107,9 +107,10 @@ Chitabry e' un'applicazione a console. Questo significa che non possiede una fin
 A differenza delle versioni precedenti, Chitabry ora utilizza un menu interattivo e filtrabile.
 
 Alla richiesta di un input (ad esempio, "Filtra accordo:"), potete iniziare a digitare parte del nome di ciò che cercate. Chitabry restringerà la lista in tempo reale. Se premete Invio su un campo vuoto (o ESC), solitamente l'operazione viene annullata.
-Se dovete selezionare una voce formata da una sola nota, ad esempio C, per la nota DO nella scelta della tonica per un accordo o una scala, dopo aver digitato la C, premete invio. Il sistema dei menu non distingue fra maiuscole e minuscole, e completa da solo le lettere che tutte le voci rimaste hanno in comune: scrivete le prime lettere, lasciate che il menu completi il resto, e premete Invio quando il nome e' intero. Se scrivete la parola per intero, le lettere che il menu aveva gia' messo si ripetono e la voce non si trova piu'.
+Se dovete selezionare una voce formata da una sola nota, ad esempio C, per la nota DO nella scelta della tonica per un accordo o una scala, dopo aver digitato la C, premete invio. Il sistema dei menu non distingue fra maiuscole e minuscole, e completa da solo le lettere che tutte le voci rimaste hanno in comune: scrivete le prime lettere, lasciate che il menu completi il resto, e premete Invio quando il nome e' intero. Se scrivete comunque la parola per intero, le lettere che il menu aveva gia' messo si ricopiano senza aggiungersi, e la voce si trova lo stesso.
 
 Questo sistema rende facilissimo trovare un tipo di scala o un accordo anche tra migliaia di opzioni!
+Il menu principale e' in ordine d'uso: le voci che scegliete piu' spesso vengono per prime, nell'elenco che si legge con il punto interrogativo e nelle lettere suggerite dal prompt, e a parita' l'ordine e' alfabetico. L'ordine segue le abitudini recenti: una voce lasciata da parte scende un poco a ogni scelta delle altre. Chitabry lo ricorda nel suo file di impostazioni. Gli altri menu restano nel loro ordine di sempre.
 
 Vediamo ora le singole voci del menu.
 

@@ -1,5 +1,5 @@
 # Chitabry, studio della chitarra e della teoria musicale.
-# Autori: Gabriele Battaglia (IZ4APU) & ClaudIA (Claude Fable 5.1, UltraCode).
+# Autori: Gabriele Battaglia (IZ4APU) & ClaudIA (Claude Opus 5.5, modalita' auto).
 # Data di concepimento: venerdi' 7 febbraio 2020.
 
 import sys
@@ -137,12 +137,17 @@ def main():
     print(f"Versione {VERSIONE} del {data_italiana()}, di {AUTORI}.")
     costruisci_cataloghi()
     print("Premere '?' per visualizzare il menu delle opzioni.")
+    # Dalla 10.1.0 il menu principale e' in ordine d'uso (issue 63,
+    # GBUtils#76): menu aggiorna da se' i contatori a ogni scelta, e qui si
+    # salvano con le impostazioni. Gli altri menu restano come sono.
+    frequenze = config.impostazioni.setdefault("frequenze_menu", {}).setdefault("principale", {})
     while True:
         strum_attivo = config.impostazioni.get("strumento_attivo", config.STRUMENTO_PREDEFINITO)
         aggiorna_descrizioni(strum_attivo)
-        scelta = menu(d=MAINMENU, keyslist=True, show=False, show_on_filter=False, ntf="Scelta non valida")
+        scelta = menu(d=MAINMENU, keyslist=True, show=False, show_on_filter=False, ordered=frequenze, ntf="Scelta non valida")
         if scelta is None:
             break
+        config.salva_modifiche()
         print(f"Hai scelto: {scelta}")
         if scelta == "Metronomo":
             avvia_metronomo()
